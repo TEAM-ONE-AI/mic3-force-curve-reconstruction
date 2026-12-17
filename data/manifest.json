@@ -1,0 +1,47 @@
+[
+  {
+    "path": "data/raw/2026-10-13_11-47-28_WMNMA_WM0.8PTD_SBS-PS_SP0.06.nhf",
+    "bytes": 54900974,
+    "sha256": "7fd846716d13f571987a06c2df1733823eebb11a2b38ab17c1ded9a4f5d38aa9"
+  },
+  {
+    "path": "data/raw/2026-10-20_13-55-19_WMNMA_WM0.8PTD_SBS-PS_10kHz.nhf",
+    "bytes": 90043114,
+    "sha256": "c9befce5e71bb68cd52f33006d73d9f9dc9084e00fbf82dc95e380818bfd8df1"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf",
+    "bytes": 686129530,
+    "sha256": "6c0114e2f1670e3b8bd4b29e004c16a582432b77ac4fb9f21de5d94d8df8bc71"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-22_12-31-40.nhf",
+    "bytes": 686129530,
+    "sha256": "90fb53b0833ed22bd365c73f7e874e077878ecfa16eb9d49379cab4f6043e562"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_09-00-56.nhf",
+    "bytes": 686129530,
+    "sha256": "47944d139d45a06c5631dce103e0bce4233eecc3198c3ce16b2837949055a044"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf",
+    "bytes": 686129530,
+    "sha256": "5698fbbaf79cf9356c1ff44c20a3047f12ac53d7b19a6093fedd85903ea3fc86"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-22_17-05-32.nhf",
+    "bytes": 686129530,
+    "sha256": "e4b65060aeb3afec7679d153a1aa5112c880e8b20017af84000c59f7033bde7d"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-23_11-41-17.nhf",
+    "bytes": 686129530,
+    "sha256": "bec6b2cb3b7aaa9311bbe6acd3d4049607a2fd8182682fc7ff984ca9778e33b1"
+  },
+  {
+    "path": "data/raw/fast_WNMA_self_adjust_air_PS-LDPE_96.47058823529412deg_2026-02-22_22-28-13.nhf",
+    "bytes": 686129530,
+    "sha256": "e645e31ee8cb815a77c932fa3a9e468af75882ddf56e71413670d14d9b86580a"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "OK",
+  "scans": 7,
+  "points": 100,
+  "rows": 42,
+  "device": "cuda",
+  "elapsed_seconds": 160.59614205360413,
+  "saved_fold_bytes": 1202127787
+}

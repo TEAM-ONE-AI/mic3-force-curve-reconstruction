@@ -1,0 +1,7 @@
+{
+  "status": "OK",
+  "scans": 7,
+  "rows": 42,
+  "device": "cuda",
+  "elapsed_seconds": 511.33520340919495
+}
